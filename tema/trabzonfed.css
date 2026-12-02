@@ -1,0 +1,74 @@
+/* =====================================================================
+   TEMA · Trabzonlular Federasyonu — YALNIZCA RENK VE LOGO
+   Yazı tipi, köşe, boşluk ve bileşen dili burada DEĞİL, cekirdek/css/kabuk.css'tedir
+   (referans panelle birebir). Kurumsal renkler: lacivert #121B2E · bordo #600014 ·
+   petrol #00779B · pembe #F2B9C4 · altın #D4B26A.
+   ===================================================================== */
+:root{
+  /* marka (bordo) skalası — #600014'ten türetildi */
+  --marka-10:#FBF2F4; --marka-25:#F6E2E6; --marka-50:#EDC5CD; --marka-100:#D98D9C; --marka-200:#B5455C;
+  --marka-300:#600014; --marka-400:#4D0010; --marka-500:#3F000D; --marka-600:#33000A; --marka-700:#600014;
+  --marka-800:#2A0009; --marka-900:#150004;
+  --acc:#600014;            /* bordo */
+  --acc-deep:#4D0010;       /* basılı / üstüne gelme */
+  --acc-rgb:96,0,20;
+  --acc-ink:#600014;        /* açık zeminde vurgu metni (beyazda 13,2:1) */
+  --on-acc:#FFFFFF;         /* bordo zemin üstündeki metin */
+
+  /* ana düğme: bordo zemin, beyaz yazı; üstüne gelince koyulaşır */
+  --btn-bg:#600014;
+  --btn-fg:#FFFFFF;
+  --btn-bg-hover:#4D0010;
+
+  /* nötrler (lacivert tabanlı) */
+  --ink:#121B2E;
+  --slate:#121B2E;
+  --slate-2:#3D4659;
+  --muted:#646C7C;
+  --line:#E7E9EE;
+  --line-2:#D9DCE3;
+  --paper:#FFFFFF;
+  --bg:#F5F6F9;
+  --golge-rgb:18,27,46;
+  --perde:rgba(18,27,46,.55);
+
+  /* anlamsal */
+  --ok:#1E6B3A;       --ok-tint:#E4F2E9;
+  --warn:#8A5A00;     --warn-tint:#FBF0DA;
+  --danger:#B3122E;   --danger-tint:#FBE7EA; --danger-deep:#8F0E25;
+  --info:#00779B;     --info-tint:#E0F1F6;
+
+  /* yan menü (lacivert) */
+  --menu-bg:#121B2E;
+  --menu-glow:rgba(212,178,106,.10);
+  --on-menu:rgba(255,255,255,.82);
+  --on-menu-mut:rgba(255,255,255,.55);
+  --on-menu-faint:rgba(255,255,255,.42);
+  --menu-hair:rgba(255,255,255,.09);
+  --menu-hover:rgba(255,255,255,.06);
+  --menu-hover-fg:#FFFFFF;
+  --menu-active-bg:#600014;
+  --menu-active-fg:#FFFFFF;
+  --menu-active-icon:#D4B26A;
+  --menu-active-cnt-bg:#D4B26A;
+  --menu-active-cnt-fg:#121B2E;
+  --menu-accent:#D4B26A;
+  --menu-cnt-bg:#D4B26A;
+  --menu-cnt-fg:#121B2E;
+  --sig-filter:brightness(0) invert(1);
+
+  /* kategori renkleri (kurumsal paletten) */
+  --kat-lacivert:#121B2E; --kat-bordo:#600014; --kat-petrol:#00779B;
+}
+:root{ --kat-altin:#9A7A33; --kat-pembe:#C4607A; --kat-yesil:#2E7D5B; --kat-mor:#6B4FA0; --kat-turuncu:#C46A2B; --kat-gri:#5A6272; }
+.kat-lacivert{--kat:var(--kat-lacivert)} .kat-bordo{--kat:var(--kat-bordo)} .kat-petrol{--kat:var(--kat-petrol)}
+.kat-altin{--kat:var(--kat-altin)} .kat-pembe{--kat:var(--kat-pembe)} .kat-yesil{--kat:var(--kat-yesil)}
+.kat-mor{--kat:var(--kat-mor)} .kat-turuncu{--kat:var(--kat-turuncu)} .kat-gri{--kat:var(--kat-gri)}
+
+/* logo — yollar bu dosyaya göredir. Menü lacivert: beyaz logo; daraltınca beyaz amblem; açık zeminde renkli logo */
+:root{--logo-oran:4.73}
+.kb-logo{background-image:url("logo-white.png")}
+.kb-logo-isaret{background-image:url("amblem-white.png")}
+.kb-logo-acik{background-image:url("logo.png")}
+.kb-giris-kart .kb-logo,.serp-fav.kb-logo-isaret{background-image:url("amblem.png")}
+.kb-giris-kart .kb-logo{background-image:url("logo.png")}

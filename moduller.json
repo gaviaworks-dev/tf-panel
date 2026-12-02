@@ -1,0 +1,2256 @@
+{
+ "proje": "trabzonfed",
+ "proje_adi": "Trabzonlular Federasyonu",
+ "tema": "tema/trabzonfed.css",
+ "site_adresi": "https://gaviaworks-dev.github.io/trabzonfed-arayuz/anasayfa.html",
+ "yakinda_sayfasi": "cekirdek/yakinda.html",
+ "menu": {
+  "katlanir": true,
+  "etkin_grup_acik": true,
+  "durumu_hatirla": true,
+  "daraltma": "ikon"
+ },
+ "roller": [
+  {
+   "id": "super",
+   "ad": "Süper Admin",
+   "seviye": 100,
+   "izin_gruplari": [
+    "*"
+   ]
+  },
+  {
+   "id": "gyy",
+   "ad": "Genel Sekreter",
+   "seviye": 80,
+   "izin_gruplari": [
+    "icerik",
+    "vitrin",
+    "yorum",
+    "rapor",
+    "sosyal",
+    "bulten-push"
+   ]
+  },
+  {
+   "id": "editor",
+   "ad": "İçerik Editörü",
+   "seviye": 50,
+   "izin_gruplari": [
+    "icerik",
+    "vitrin",
+    "yorum",
+    "ai-havuz"
+   ]
+  },
+  {
+   "id": "kat-ed",
+   "ad": "Dernek Sorumlusu",
+   "seviye": 40,
+   "izin_gruplari": [
+    "icerik",
+    "spor"
+   ]
+  },
+  {
+   "id": "sosyal",
+   "ad": "Başvuru Sorumlusu",
+   "seviye": 40,
+   "izin_gruplari": [
+    "sosyal",
+    "bulten-push"
+   ]
+  },
+  {
+   "id": "analist",
+   "ad": "Analist",
+   "seviye": 30,
+   "izin_gruplari": [
+    "rapor"
+   ]
+  }
+ ],
+ "rol_degistirici": [
+  "super",
+  "gyy",
+  "editor",
+  "kat-ed",
+  "sosyal",
+  "analist"
+ ],
+ "etkilesim": {
+  "satir": "sayfa",
+  "kucuk_tanim": "cekmece",
+  "onay": "pencere"
+ },
+ "izin_gruplari": [
+  {
+   "id": "mali",
+   "ad": "Bağış ve Mali Kayıt",
+   "aciklama": "Bağış tahsilatı, kampanya ve mali tablolar"
+  },
+  {
+   "id": "cron-saglik",
+   "ad": "Cron ve Sistem Sağlığı",
+   "aciklama": "Cron, kuyruk, entegrasyon hataları"
+  },
+  {
+   "id": "icerik",
+   "ad": "İçerik",
+   "aciklama": "Haber, duyuru, etkinlik, kültür ve medya kaydı oluşturma, düzenleme, yayınlama"
+  },
+  {
+   "id": "vitrin",
+   "ad": "Vitrin ve Duyurular",
+   "aciklama": "Ana sayfa vitrini ve öncelikli duyurular"
+  },
+  {
+   "id": "yorum",
+   "ad": "Mesaj ve Başvuru",
+   "aciklama": "Mesaj ve başvuruları görme, yanıtlama, not ekleme"
+  },
+  {
+   "id": "ai-havuz",
+   "ad": "Dernek ve İlçe",
+   "aciklama": "Dernek profilleri, yetkililer, ilçe sayfaları"
+  },
+  {
+   "id": "spor",
+   "ad": "Kültür ve Medya",
+   "aciklama": "Yayla, miras, mutfak, sözlük ve medya arşivi"
+  },
+  {
+   "id": "sosyal",
+   "ad": "Etkinlik ve Takvim",
+   "aciklama": "Etkinlik takvimi ve katılım kayıtları"
+  },
+  {
+   "id": "bulten-push",
+   "ad": "E-bülten ve Bildirim",
+   "aciklama": "E-bülten ve SMS hatırlatma"
+  },
+  {
+   "id": "rapor",
+   "ad": "Raporlar",
+   "aciklama": "Rapor görüntüleme ve dışa aktarım"
+  }
+ ],
+ "dogrulama": {
+  "yontem": "eposta-kodu",
+  "giriste_sorulmayan_roller": [
+   "super"
+  ],
+  "hassas_islemler": [
+   "rol-degistir",
+   "toplu-silme",
+   "bakim-modu-ac",
+   "sifre-degistir",
+   "disa-aktarim"
+  ]
+ },
+ "gruplar": [
+  {
+   "id": "panel",
+   "ad": null,
+   "sira": 1
+  },
+  {
+   "id": "federasyon",
+   "ad": "Federasyon ve Kurumsal",
+   "sira": 2
+  },
+  {
+   "id": "dernekler",
+   "ad": "Dernekler ve İlçeler",
+   "sira": 3
+  },
+  {
+   "id": "faaliyet",
+   "ad": "Etkinlik ve Gündem",
+   "sira": 4
+  },
+  {
+   "id": "kultur",
+   "ad": "Kültür, Trabzon ve Medya",
+   "sira": 5
+  },
+  {
+   "id": "basvuru",
+   "ad": "İletişim ve Başvurular",
+   "sira": 6
+  },
+  {
+   "id": "sistem",
+   "ad": "Sistem",
+   "sira": 7
+  }
+ ],
+ "sosyal_baglantilar": {
+  "platformlar": [
+   {
+    "id": "facebook",
+    "ad": "Facebook",
+    "ikon": "fa-brands fa-facebook",
+    "onek": "facebook.com/",
+    "acik": true
+   },
+   {
+    "id": "instagram",
+    "ad": "Instagram",
+    "ikon": "fa-brands fa-instagram",
+    "onek": "instagram.com/",
+    "acik": true
+   },
+   {
+    "id": "youtube",
+    "ad": "YouTube",
+    "ikon": "fa-brands fa-youtube",
+    "onek": "youtube.com/@",
+    "acik": true
+   },
+   {
+    "id": "x",
+    "ad": "X",
+    "ikon": "fa-brands fa-x-twitter",
+    "onek": "x.com/",
+    "acik": true
+   },
+   {
+    "id": "linkedin",
+    "ad": "LinkedIn",
+    "ikon": "fa-brands fa-linkedin",
+    "onek": "linkedin.com/company/",
+    "acik": true
+   }
+  ]
+ },
+ "moduller": [
+  {
+   "id": "kontrol-paneli",
+   "ad": "Kontrol Paneli",
+   "cekirdek": false,
+   "acik": true,
+   "grup": "panel",
+   "sira": 1,
+   "klasor": "moduller/kontrol-paneli/",
+   "roller": [
+    "super",
+    "gyy",
+    "editor",
+    "kat-ed",
+    "sosyal",
+    "analist"
+   ],
+   "bagimli": [],
+   "bilesenler": [],
+   "ayarlar": {
+    "zorunlu": {}
+   },
+   "sayfalar": [
+    {
+     "id": "ana",
+     "baslik": "Kontrol Paneli",
+     "ikon": "fa-gauge-high",
+     "dosya": "moduller/kontrol-paneli/index.html",
+     "hazir": true,
+     "menude": true
+    }
+   ]
+  },
+  {
+   "id": "kurumsal",
+   "ad": "Federasyon ve Kurumsal Yapı",
+   "cekirdek": false,
+   "acik": true,
+   "grup": "federasyon",
+   "sira": 1,
+   "klasor": "moduller/kurumsal/",
+   "roller": [
+    "super",
+    "gyy",
+    "editor"
+   ],
+   "bagimli": [],
+   "bilesenler": [],
+   "ayarlar": {
+    "zorunlu": {
+     "sayfa": {
+      "taslak": [
+       "baslik"
+      ],
+      "yayin": [
+       "baslik",
+       "metin"
+      ],
+      "sistem": [
+       "adres"
+      ]
+     },
+     "kisi": {
+      "taslak": [
+       "ad"
+      ],
+      "yayin": [
+       "ad",
+       "gorev",
+       "kurul"
+      ],
+      "sistem": []
+     },
+     "komisyon": {
+      "taslak": [
+       "baslik"
+      ],
+      "yayin": [
+       "baslik",
+       "metin"
+      ],
+      "sistem": []
+     },
+     "kayit": {
+      "taslak": [
+       "baslik"
+      ],
+      "yayin": [
+       "baslik"
+      ],
+      "sistem": []
+     },
+     "kategori": {
+      "taslak": [
+       "ad"
+      ],
+      "yayin": [
+       "ad"
+      ],
+      "sistem": []
+     }
+    },
+    "gorsel_alanlari": {
+     "kapak": {
+      "web": {
+       "kart": {
+        "oran": "16:10",
+        "px": [
+         400,
+         250
+        ]
+       },
+       "detay": {
+        "oran": "2.4:1",
+        "px": [
+         1384,
+         576
+        ]
+       }
+      },
+      "mobil": {
+       "kart": {
+        "oran": "16:10",
+        "px": [
+         358,
+         224
+        ]
+       }
+      },
+      "mobil_webden_kirpilir": true
+     },
+     "portre": {
+      "web": {
+       "kart": {
+        "oran": "4:5",
+        "px": [
+         320,
+         400
+        ]
+       }
+      },
+      "mobil": {
+       "kart": {
+        "oran": "4:5",
+        "px": [
+         280,
+         350
+        ]
+       }
+      },
+      "mobil_webden_kirpilir": true
+     }
+    }
+   },
+   "sayfalar": [
+    {
+     "id": "sayfalar",
+     "baslik": "Kurumsal Sayfalar",
+     "ikon": "fa-building-columns",
+     "dosya": "moduller/kurumsal/index.html",
+     "hazir": true,
+     "menude": true
+    },
+    {
+     "id": "sayfa",
+     "baslik": "Kurumsal Sayfa Düzenle",
+     "ikon": "fa-building-columns",
+     "dosya": "moduller/kurumsal/sayfa.html",
+     "hazir": true,
+     "menude": false
+    },
+    {
+     "id": "yonetim",
+     "baslik": "Başkanlık ve Kurullar",
+     "ikon": "fa-user-tie",
+     "dosya": "moduller/kurumsal/yonetim.html",
+     "hazir": true,
+     "menude": true
+    },
+    {
+     "id": "kisi",
+     "baslik": "Kurul Üyesi Düzenle",
+     "ikon": "fa-user-tie",
+     "dosya": "moduller/kurumsal/kisi.html",
+     "hazir": true,
+     "menude": false
+    },
+    {
+     "id": "komisyonlar",
+     "baslik": "Komisyonlar",
+     "ikon": "fa-people-roof",
+     "dosya": "moduller/kurumsal/komisyonlar.html",
+     "hazir": true,
+     "menude": true
+    },
+    {
+     "id": "komisyon",
+     "baslik": "Komisyon Düzenle",
+     "ikon": "fa-people-roof",
+     "dosya": "moduller/kurumsal/komisyon.html",
+     "hazir": true,
+     "menude": false
+    },
+    {
+     "id": "kollar",
+     "baslik": "Kadın ve Gençlik Kolları",
+     "ikon": "fa-people-group",
+     "dosya": "moduller/kurumsal/kollar.html",
+     "hazir": true,
+     "menude": true
+    },
+    {
+     "id": "aile",
+     "baslik": "Federasyon Ailesi",
+     "ikon": "fa-handshake",
+     "dosya": "moduller/kurumsal/aile.html",
+     "hazir": true,
+     "menude": true
+    },
+    {
+     "id": "belgeler",
+     "baslik": "Şeffaflık ve Belgeler",
+     "ikon": "fa-file-shield",
+     "dosya": "moduller/kurumsal/belgeler.html",
+     "hazir": true,
+     "menude": true
+    },
+    {
+     "id": "temsilcilikler",
+     "baslik": "Temsilcilikler",
+     "ikon": "fa-map-location-dot",
+     "dosya": "moduller/kurumsal/temsilcilikler.html",
+     "hazir": true,
+     "menude": true
+    },
+    {
+     "id": "kayit",
+     "baslik": "Kayıt Düzenle",
+     "ikon": "fa-pen-to-square",
+     "dosya": "moduller/kurumsal/kayit.html",
+     "hazir": true,
+     "menude": false
+    }
+   ]
+  },
+  {
+   "id": "dernekler",
+   "ad": "Bağlı Dernekler ve 18 İlçe",
+   "cekirdek": false,
+   "acik": true,
+   "grup": "dernekler",
+   "sira": 1,
+   "klasor": "moduller/dernekler/",
+   "roller": [
+    "super",
+    "gyy",
+    "kat-ed",
+    "analist"
+   ],
+   "bagimli": [],
+   "bilesenler": [],
+   "ayarlar": {
+    "zorunlu": {
+     "dernek": {
+      "taslak": [
+       "baslik"
+      ],
+      "yayin": [
+       "baslik",
+       "ilce",
+       "tur",
+       "eposta"
+      ],
+      "sistem": []
+     },
+     "ilce": {
+      "taslak": [
+       "baslik"
+      ],
+      "yayin": [
+       "baslik",
+       "metin"
+      ],
+      "sistem": []
+     },
+     "kategori": {
+      "taslak": [
+       "ad"
+      ],
+      "yayin": [
+       "ad"
+      ],
+      "sistem": []
+     }
+    },
+    "gorsel_alanlari": {
+     "kapak": {
+      "web": {
+       "kart": {
+        "oran": "16:10",
+        "px": [
+         400,
+         250
+        ]
+       },
+       "detay": {
+        "oran": "2.4:1",
+        "px": [
+         1384,
+         576
+        ]
+       }
+      },
+      "mobil": {
+       "kart": {
+        "oran": "16:10",
+        "px": [
+         358,
+         224
+        ]
+       }
+      },
+      "mobil_webden_kirpilir": true
+     },
+     "logo": {
+      "web": {
+       "kart": {
+        "oran": "1:1",
+        "px": [
+         160,
+         160
+        ]
+       }
+      },
+      "mobil": {
+       "kart": {
+        "oran": "1:1",
+        "px": [
+         96,
+         96
+        ]
+       }
+      },
+      "mobil_webden_kirpilir": true
+     }
+    }
+   },
+   "sayfalar": [
+    {
+     "id": "liste",
+     "baslik": "Dernekler",
+     "ikon": "fa-landmark-flag",
+     "dosya": "moduller/dernekler/index.html",
+     "hazir": true,
+     "menude": true,
+     "roller": [
+      "super",
+      "gyy",
+      "kat-ed"
+     ]
+    },
+    {
+     "id": "duzenle",
+     "baslik": "Dernek Düzenle",
+     "ikon": "fa-landmark-flag",
+     "dosya": "moduller/dernekler/duzenle.html",
+     "hazir": true,
+     "menude": false,
+     "roller": [
+      "super",
+      "gyy",
+      "kat-ed"
+     ]
+    },
+    {
+     "id": "ilceler",
+     "baslik": "18 İlçe",
+     "ikon": "fa-map",
+     "dosya": "moduller/dernekler/ilceler.html",
+     "hazir": true,
+     "menude": true,
+     "roller": [
+      "super",
+      "gyy",
+      "kat-ed"
+     ]
+    },
+    {
+     "id": "ilce",
+     "baslik": "İlçe Düzenle",
+     "ikon": "fa-map",
+     "dosya": "moduller/dernekler/ilce.html",
+     "hazir": true,
+     "menude": false,
+     "roller": [
+      "super",
+      "gyy",
+      "kat-ed"
+     ]
+    },
+    {
+     "id": "uyeler",
+     "baslik": "Dernek Üyeleri",
+     "ikon": "fa-address-book",
+     "dosya": "moduller/dernekler/uyeler.html",
+     "hazir": true,
+     "menude": true,
+     "roller": [
+      "super",
+      "gyy",
+      "kat-ed",
+      "analist"
+     ]
+    },
+    {
+     "id": "istatistik",
+     "baslik": "Dernek İstatistikleri",
+     "ikon": "fa-chart-column",
+     "dosya": "moduller/dernekler/istatistik.html",
+     "hazir": true,
+     "menude": true,
+     "roller": [
+      "super",
+      "gyy",
+      "kat-ed",
+      "analist"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "faaliyet",
+   "ad": "Etkinlik, Program, Gündem ve Duyuru",
+   "cekirdek": false,
+   "acik": true,
+   "grup": "faaliyet",
+   "sira": 1,
+   "klasor": "moduller/faaliyet/",
+   "roller": [
+    "super",
+    "gyy",
+    "editor",
+    "kat-ed"
+   ],
+   "bagimli": [],
+   "bilesenler": [],
+   "ayarlar": {
+    "zorunlu": {
+     "etkinlik": {
+      "taslak": [
+       "baslik"
+      ],
+      "yayin": [
+       "baslik",
+       "tarih",
+       "yer",
+       "kategori"
+      ],
+      "sistem": []
+     },
+     "icerik": {
+      "taslak": [
+       "baslik"
+      ],
+      "yayin": [
+       "baslik",
+       "spot",
+       "metin",
+       "kapak"
+      ],
+      "sistem": []
+     },
+     "kayit": {
+      "taslak": [
+       "baslik"
+      ],
+      "yayin": [
+       "baslik"
+      ],
+      "sistem": []
+     },
+     "kategori": {
+      "taslak": [
+       "ad"
+      ],
+      "yayin": [
+       "ad"
+      ],
+      "sistem": []
+     }
+    },
+    "gorsel_alanlari": {
+     "kapak": {
+      "web": {
+       "kart": {
+        "oran": "16:10",
+        "px": [
+         400,
+         250
+        ]
+       },
+       "detay": {
+        "oran": "2.4:1",
+        "px": [
+         1384,
+         576
+        ]
+       }
+      },
+      "mobil": {
+       "kart": {
+        "oran": "16:10",
+        "px": [
+         358,
+         224
+        ]
+       }
+      },
+      "mobil_webden_kirpilir": true
+     }
+    }
+   },
+   "sayfalar": [
+    {
+     "id": "etkinlikler",
+     "baslik": "Etkinlikler ve Takvim",
+     "ikon": "fa-calendar-days",
+     "dosya": "moduller/faaliyet/index.html",
+     "hazir": true,
+     "menude": true
+    },
+    {
+     "id": "etkinlik",
+     "baslik": "Etkinlik Düzenle",
+     "ikon": "fa-calendar-days",
+     "dosya": "moduller/faaliyet/etkinlik.html",
+     "hazir": true,
+     "menude": false
+    },
+    {
+     "id": "duyurular",
+     "baslik": "Duyurular",
+     "ikon": "fa-bullhorn",
+     "dosya": "moduller/faaliyet/duyurular.html",
+     "hazir": true,
+     "menude": true
+    },
+    {
+     "id": "haberler",
+     "baslik": "Haberler ve Gündem",
+     "ikon": "fa-newspaper",
+     "dosya": "moduller/faaliyet/haberler.html",
+     "hazir": true,
+     "menude": true
+    },
+    {
+     "id": "icerik",
+     "baslik": "Haber ve Duyuru Düzenle",
+     "ikon": "fa-pen-to-square",
+     "dosya": "moduller/faaliyet/icerik.html",
+     "hazir": true,
+     "menude": false
+    },
+    {
+     "id": "projeler",
+     "baslik": "Projeler ve Kampanyalar",
+     "ikon": "fa-hand-holding-heart",
+     "dosya": "moduller/faaliyet/projeler.html",
+     "hazir": true,
+     "menude": true
+    },
+    {
+     "id": "dayanisma",
+     "baslik": "Taziye ve Mutlu Günler",
+     "ikon": "fa-dove",
+     "dosya": "moduller/faaliyet/dayanisma.html",
+     "hazir": true,
+     "menude": true
+    },
+    {
+     "id": "vitrin",
+     "baslik": "Ana Sayfa Vitrini",
+     "ikon": "fa-table-cells-large",
+     "dosya": "moduller/faaliyet/vitrin.html",
+     "hazir": true,
+     "menude": true,
+     "roller": [
+      "super",
+      "gyy",
+      "editor"
+     ]
+    },
+    {
+     "id": "kayit",
+     "baslik": "Kayıt Düzenle",
+     "ikon": "fa-pen-to-square",
+     "dosya": "moduller/faaliyet/kayit.html",
+     "hazir": true,
+     "menude": false
+    }
+   ]
+  },
+  {
+   "id": "kultur",
+   "ad": "Kültür, Yayla, Tarih ve Gastronomi",
+   "cekirdek": false,
+   "acik": true,
+   "grup": "kultur",
+   "sira": 1,
+   "klasor": "moduller/kultur/",
+   "roller": [
+    "super",
+    "gyy",
+    "editor"
+   ],
+   "bagimli": [],
+   "bilesenler": [],
+   "ayarlar": {
+    "zorunlu": {
+     "kayit": {
+      "taslak": [
+       "baslik"
+      ],
+      "yayin": [
+       "baslik",
+       "metin"
+      ],
+      "sistem": []
+     },
+     "kategori": {
+      "taslak": [
+       "ad"
+      ],
+      "yayin": [
+       "ad"
+      ],
+      "sistem": []
+     }
+    },
+    "gorsel_alanlari": {
+     "kapak": {
+      "web": {
+       "kart": {
+        "oran": "16:10",
+        "px": [
+         400,
+         250
+        ]
+       },
+       "detay": {
+        "oran": "2.4:1",
+        "px": [
+         1384,
+         576
+        ]
+       }
+      },
+      "mobil": {
+       "kart": {
+        "oran": "16:10",
+        "px": [
+         358,
+         224
+        ]
+       }
+      },
+      "mobil_webden_kirpilir": true
+     }
+    }
+   },
+   "sayfalar": [
+    {
+     "id": "yaylalar",
+     "baslik": "Yaylalar",
+     "ikon": "fa-mountain-sun",
+     "dosya": "moduller/kultur/index.html",
+     "hazir": true,
+     "menude": true
+    },
+    {
+     "id": "miras",
+     "baslik": "Kültürel Miras ve Tarih",
+     "ikon": "fa-monument",
+     "dosya": "moduller/kultur/miras.html",
+     "hazir": true,
+     "menude": true
+    },
+    {
+     "id": "mutfak",
+     "baslik": "Trabzon Mutfağı",
+     "ikon": "fa-utensils",
+     "dosya": "moduller/kultur/mutfak.html",
+     "hazir": true,
+     "menude": true
+    },
+    {
+     "id": "buyuklerimiz",
+     "baslik": "Büyüklerimiz",
+     "ikon": "fa-user-clock",
+     "dosya": "moduller/kultur/buyuklerimiz.html",
+     "hazir": true,
+     "menude": true
+    },
+    {
+     "id": "sozluk",
+     "baslik": "Trabzon Ağzı Sözlüğü",
+     "ikon": "fa-book-open",
+     "dosya": "moduller/kultur/sozluk.html",
+     "hazir": true,
+     "menude": true
+    },
+    {
+     "id": "kayit",
+     "baslik": "Kültür Kaydı Düzenle",
+     "ikon": "fa-pen-to-square",
+     "dosya": "moduller/kultur/kayit.html",
+     "hazir": true,
+     "menude": false
+    }
+   ]
+  },
+  {
+   "id": "medya",
+   "ad": "Medya, Galeri ve Arşiv",
+   "cekirdek": false,
+   "acik": true,
+   "grup": "kultur",
+   "sira": 2,
+   "klasor": "moduller/medya/",
+   "roller": [
+    "super",
+    "gyy",
+    "editor"
+   ],
+   "bagimli": [],
+   "bilesenler": [],
+   "ayarlar": {
+    "zorunlu": {
+     "medya": {
+      "taslak": [
+       "baslik"
+      ],
+      "yayin": [
+       "baslik",
+       "tur",
+       "kapak"
+      ],
+      "sistem": []
+     },
+     "kategori": {
+      "taslak": [
+       "ad"
+      ],
+      "yayin": [
+       "ad"
+      ],
+      "sistem": []
+     }
+    },
+    "gorsel_alanlari": {
+     "kapak": {
+      "web": {
+       "kart": {
+        "oran": "16:10",
+        "px": [
+         400,
+         250
+        ]
+       },
+       "detay": {
+        "oran": "2.4:1",
+        "px": [
+         1384,
+         576
+        ]
+       }
+      },
+      "mobil": {
+       "kart": {
+        "oran": "16:10",
+        "px": [
+         358,
+         224
+        ]
+       }
+      },
+      "mobil_webden_kirpilir": true
+     }
+    }
+   },
+   "sayfalar": [
+    {
+     "id": "galeri",
+     "baslik": "Foto, Video ve Belge",
+     "ikon": "fa-photo-film",
+     "dosya": "moduller/medya/index.html",
+     "hazir": true,
+     "menude": true
+    },
+    {
+     "id": "duzenle",
+     "baslik": "Medya Düzenle",
+     "ikon": "fa-photo-film",
+     "dosya": "moduller/medya/duzenle.html",
+     "hazir": true,
+     "menude": false
+    },
+    {
+     "id": "basin",
+     "baslik": "Basın Odası",
+     "ikon": "fa-id-badge",
+     "dosya": "moduller/medya/basin.html",
+     "hazir": true,
+     "menude": true
+    },
+    {
+     "id": "trabzonspor",
+     "baslik": "Trabzonspor Haberleri",
+     "ikon": "fa-futbol",
+     "dosya": "moduller/medya/trabzonspor.html",
+     "hazir": true,
+     "menude": true
+    }
+   ]
+  },
+  {
+   "id": "basvuru",
+   "ad": "İletişim, Başvuru, Üyelik ve Talep",
+   "cekirdek": false,
+   "acik": true,
+   "grup": "basvuru",
+   "sira": 1,
+   "klasor": "moduller/basvuru/",
+   "roller": [
+    "super",
+    "gyy",
+    "sosyal"
+   ],
+   "bagimli": [],
+   "bilesenler": [],
+   "ayarlar": {
+    "zorunlu": {
+     "yanit": {
+      "taslak": [],
+      "yayin": [
+       "yanit"
+      ],
+      "sistem": []
+     },
+     "not": {
+      "taslak": [],
+      "yayin": [
+       "not"
+      ],
+      "sistem": []
+     }
+    }
+   },
+   "sayfalar": [
+    {
+     "id": "mesajlar",
+     "baslik": "Gelen Mesajlar",
+     "ikon": "fa-envelope",
+     "dosya": "moduller/basvuru/index.html",
+     "hazir": true,
+     "menude": true,
+     "rozet": "mesaj_yeni"
+    },
+    {
+     "id": "mesaj",
+     "baslik": "Mesaj Ayrıntısı",
+     "ikon": "fa-envelope",
+     "dosya": "moduller/basvuru/mesaj.html",
+     "hazir": true,
+     "menude": false
+    },
+    {
+     "id": "basvurular",
+     "baslik": "Başvurular ve Talepler",
+     "ikon": "fa-file-signature",
+     "dosya": "moduller/basvuru/basvurular.html",
+     "hazir": true,
+     "menude": true,
+     "rozet": "basvuru_yeni"
+    },
+    {
+     "id": "basvuru",
+     "baslik": "Başvuru Ayrıntısı",
+     "ikon": "fa-file-signature",
+     "dosya": "moduller/basvuru/basvuru.html",
+     "hazir": true,
+     "menude": false
+    },
+    {
+     "id": "bulten",
+     "baslik": "E-Bülten Aboneleri",
+     "ikon": "fa-envelope-open-text",
+     "dosya": "moduller/basvuru/bulten.html",
+     "hazir": true,
+     "menude": true
+    },
+    {
+     "id": "formlar",
+     "baslik": "Site Formları",
+     "ikon": "fa-rectangle-list",
+     "dosya": "moduller/basvuru/formlar.html",
+     "hazir": true,
+     "menude": true,
+     "roller": [
+      "super",
+      "gyy"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kariyer",
+   "ad": "Kariyer, Ürünler ve TF Kart",
+   "cekirdek": false,
+   "acik": true,
+   "grup": "basvuru",
+   "sira": 2,
+   "klasor": "moduller/kariyer/",
+   "roller": [
+    "super",
+    "gyy",
+    "editor",
+    "sosyal"
+   ],
+   "bagimli": [],
+   "bilesenler": [],
+   "ayarlar": {
+    "zorunlu": {
+     "kayit": {
+      "taslak": [
+       "baslik"
+      ],
+      "yayin": [
+       "baslik",
+       "kategori"
+      ],
+      "sistem": []
+     },
+     "kategori": {
+      "taslak": [
+       "ad"
+      ],
+      "yayin": [
+       "ad"
+      ],
+      "sistem": []
+     }
+    },
+    "gorsel_alanlari": {
+     "kapak": {
+      "web": {
+       "kart": {
+        "oran": "16:10",
+        "px": [
+         400,
+         250
+        ]
+       },
+       "detay": {
+        "oran": "2.4:1",
+        "px": [
+         1384,
+         576
+        ]
+       }
+      },
+      "mobil": {
+       "kart": {
+        "oran": "16:10",
+        "px": [
+         358,
+         224
+        ]
+       }
+      },
+      "mobil_webden_kirpilir": true
+     }
+    }
+   },
+   "sayfalar": [
+    {
+     "id": "ilanlar",
+     "baslik": "İş ve Staj İlanları",
+     "ikon": "fa-briefcase",
+     "dosya": "moduller/kariyer/index.html",
+     "hazir": true,
+     "menude": true
+    },
+    {
+     "id": "profesyoneller",
+     "baslik": "Profesyoneller Rehberi",
+     "ikon": "fa-user-graduate",
+     "dosya": "moduller/kariyer/profesyoneller.html",
+     "hazir": true,
+     "menude": true
+    },
+    {
+     "id": "urunler",
+     "baslik": "Memleket Ürünleri",
+     "ikon": "fa-basket-shopping",
+     "dosya": "moduller/kariyer/urunler.html",
+     "hazir": true,
+     "menude": true
+    },
+    {
+     "id": "tfkart",
+     "baslik": "TF Kart İşletmeleri",
+     "ikon": "fa-id-card",
+     "dosya": "moduller/kariyer/tfkart.html",
+     "hazir": true,
+     "menude": true
+    },
+    {
+     "id": "kayit",
+     "baslik": "Kariyer Kaydı Düzenle",
+     "ikon": "fa-pen-to-square",
+     "dosya": "moduller/kariyer/kayit.html",
+     "hazir": true,
+     "menude": false
+    }
+   ]
+  },
+  {
+   "id": "kullanicilar",
+   "ad": "Kullanıcılar",
+   "cekirdek": true,
+   "acik": true,
+   "grup": "sistem",
+   "sira": 1,
+   "klasor": "cekirdek/kullanicilar/",
+   "roller": [
+    "super",
+    "gyy"
+   ],
+   "bagimli": [],
+   "bilesenler": [
+    "veri-tablosu",
+    "satir-eylemleri",
+    "toplu-islem",
+    "cop-sekmesi",
+    "bos-durum",
+    "aranabilir-liste",
+    "cip-girisi",
+    "sekmeli-duzenleme",
+    "onay-zinciri",
+    "eposta-kodu",
+    "kisa-bildirim",
+    "uyari-bandi",
+    "durum-rozeti",
+    "kart",
+    "kisa-liste",
+    "avatar",
+    "eposta",
+    "telefon",
+    "zengin-metin",
+    "zorunlu-alan",
+    "silinemez"
+   ],
+   "ayarlar": {
+    "zorunlu": {
+     "okur-durum": {
+      "taslak": [],
+      "yayin": [
+       "gerekce"
+      ],
+      "sistem": []
+     },
+     "okur": {
+      "taslak": [
+       "ad"
+      ],
+      "yayin": [
+       "ad"
+      ],
+      "sistem": []
+     },
+     "uye-durum": {
+      "taslak": [],
+      "yayin": [
+       "gerekce"
+      ],
+      "sistem": []
+     },
+     "uye": {
+      "taslak": [
+       "ad"
+      ],
+      "yayin": [
+       "ad",
+       "eposta"
+      ],
+      "sistem": []
+     },
+     "davet": {
+      "taslak": [],
+      "yayin": [
+       "ad",
+       "eposta",
+       "rol"
+      ],
+      "sistem": []
+     }
+    }
+   },
+   "sayfalar": [
+    {
+     "id": "liste",
+     "baslik": "Kullanıcılar",
+     "ikon": "fa-users",
+     "dosya": "cekirdek/kullanicilar/index.html",
+     "hazir": true,
+     "menude": true
+    },
+    {
+     "id": "uye",
+     "baslik": "Ekip Üyesi",
+     "ikon": "fa-user",
+     "dosya": "cekirdek/kullanicilar/uye.html",
+     "hazir": true,
+     "menude": false
+    },
+    {
+     "id": "davet",
+     "baslik": "Ekip Üyesi Davet Et",
+     "ikon": "fa-user-plus",
+     "dosya": "cekirdek/kullanicilar/davet.html",
+     "hazir": true,
+     "menude": false
+    },
+    {
+     "id": "okurlar",
+     "baslik": "Site Üyeleri",
+     "ikon": "fa-user-group",
+     "dosya": "cekirdek/kullanicilar/okurlar.html",
+     "hazir": true,
+     "menude": false
+    },
+    {
+     "id": "okur",
+     "baslik": "Site Üyesi",
+     "ikon": "fa-user",
+     "dosya": "cekirdek/kullanicilar/okur.html",
+     "hazir": true,
+     "menude": false
+    }
+   ]
+  },
+  {
+   "id": "kimlik-yetki",
+   "ad": "Kimlik ve Yetki",
+   "cekirdek": true,
+   "acik": true,
+   "grup": "sistem",
+   "sira": 2,
+   "klasor": "cekirdek/kimlik-yetki/",
+   "roller": [
+    "super",
+    "gyy"
+   ],
+   "bagimli": [],
+   "bilesenler": [
+    "veri-tablosu",
+    "satir-eylemleri",
+    "toplu-islem",
+    "cop-sekmesi",
+    "bos-durum",
+    "aranabilir-liste",
+    "cip-girisi",
+    "sekmeli-duzenleme",
+    "izin-matrisi",
+    "onay",
+    "onay-zinciri",
+    "eposta-kodu",
+    "tasiyarak-silme",
+    "tasiyarak-silme-tetik",
+    "kisa-bildirim",
+    "uyari-bandi",
+    "durum-rozeti",
+    "kart",
+    "kisa-liste",
+    "avatar",
+    "birimli-sayi",
+    "eposta",
+    "telefon",
+    "sifre-alani",
+    "kod-kutulari",
+    "giris-duzeni",
+    "sayfa-durumu",
+    "gorsel-alani",
+    "kirpma",
+    "zorunlu-alan",
+    "silinemez"
+   ],
+   "ayarlar": {
+    "gorsel_alanlari": {
+     "profil": {
+      "web": {
+       "kart": {
+        "oran": "1:1",
+        "px": [
+         256,
+         256
+        ]
+       }
+      }
+     }
+    },
+    "zorunlu": {
+     "davet-kabul": {
+      "taslak": [],
+      "yayin": [
+       "sifre",
+       "sifre-tekrar",
+       "kurallar"
+      ],
+      "sistem": []
+     },
+     "yeni-sifre": {
+      "taslak": [],
+      "yayin": [
+       "sifre",
+       "sifre-tekrar"
+      ],
+      "sistem": []
+     },
+     "sifremi-unuttum": {
+      "taslak": [],
+      "yayin": [
+       "eposta"
+      ],
+      "sistem": []
+     },
+     "giris": {
+      "taslak": [],
+      "yayin": [
+       "eposta",
+       "sifre"
+      ],
+      "sistem": []
+     },
+     "profil": {
+      "taslak": [],
+      "yayin": [
+       "ad",
+       "eposta"
+      ],
+      "sistem": []
+     },
+     "izin-grubu": {
+      "taslak": [
+       "ad"
+      ],
+      "yayin": [
+       "ad"
+      ],
+      "sistem": [
+       "kod"
+      ]
+     },
+     "rol": {
+      "taslak": [
+       "ad"
+      ],
+      "yayin": [
+       "ad",
+       "seviye"
+      ],
+      "sistem": []
+     }
+    }
+   },
+   "sayfalar": [
+    {
+     "id": "roller",
+     "baslik": "Roller ve Yetki",
+     "ikon": "fa-user-shield",
+     "dosya": "cekirdek/kimlik-yetki/index.html",
+     "hazir": true,
+     "menude": true
+    },
+    {
+     "id": "rol",
+     "baslik": "Rol Düzenle",
+     "ikon": "fa-user-shield",
+     "dosya": "cekirdek/kimlik-yetki/rol.html",
+     "hazir": true,
+     "menude": false
+    },
+    {
+     "id": "izin-gruplari",
+     "baslik": "İzin Grupları",
+     "ikon": "fa-layer-group",
+     "dosya": "cekirdek/kimlik-yetki/izin-gruplari.html",
+     "hazir": true,
+     "menude": false
+    },
+    {
+     "id": "izin-grubu",
+     "baslik": "İzin Grubu Düzenle",
+     "ikon": "fa-layer-group",
+     "dosya": "cekirdek/kimlik-yetki/izin-grubu.html",
+     "hazir": true,
+     "menude": false
+    },
+    {
+     "id": "oturumlar",
+     "baslik": "Aktif Oturumlar",
+     "ikon": "fa-laptop",
+     "dosya": "cekirdek/kimlik-yetki/oturumlar.html",
+     "hazir": true,
+     "menude": false,
+     "roller": [
+      "super",
+      "gyy",
+      "editor",
+      "kat-ed",
+      "sosyal",
+      "analist"
+     ]
+    },
+    {
+     "id": "bildirimler",
+     "baslik": "Bildirimler",
+     "ikon": "fa-bell",
+     "dosya": "cekirdek/kimlik-yetki/bildirimler.html",
+     "hazir": true,
+     "menude": false,
+     "roller": [
+      "super",
+      "gyy",
+      "editor",
+      "kat-ed",
+      "sosyal",
+      "analist"
+     ]
+    },
+    {
+     "id": "guvenlik",
+     "baslik": "Güvenlik Politikası",
+     "ikon": "fa-shield-halved",
+     "dosya": "cekirdek/kimlik-yetki/guvenlik.html",
+     "hazir": true,
+     "menude": false
+    },
+    {
+     "id": "profil",
+     "baslik": "Profilim",
+     "ikon": "fa-user",
+     "dosya": "cekirdek/kimlik-yetki/profil.html",
+     "hazir": true,
+     "menude": false,
+     "roller": [
+      "super",
+      "gyy",
+      "editor",
+      "kat-ed",
+      "sosyal",
+      "analist"
+     ]
+    },
+    {
+     "id": "giris",
+     "baslik": "Giriş",
+     "ikon": "fa-right-to-bracket",
+     "dosya": "cekirdek/kimlik-yetki/giris.html",
+     "hazir": true,
+     "menude": false,
+     "roller": [
+      "super",
+      "gyy",
+      "editor",
+      "kat-ed",
+      "sosyal",
+      "analist"
+     ]
+    },
+    {
+     "id": "dogrulama",
+     "baslik": "İki Adımlı Doğrulama",
+     "ikon": "fa-shield",
+     "dosya": "cekirdek/kimlik-yetki/dogrulama.html",
+     "hazir": true,
+     "menude": false,
+     "roller": [
+      "super",
+      "gyy",
+      "editor",
+      "kat-ed",
+      "sosyal",
+      "analist"
+     ]
+    },
+    {
+     "id": "sifremi-unuttum",
+     "baslik": "Şifremi Unuttum",
+     "ikon": "fa-key",
+     "dosya": "cekirdek/kimlik-yetki/sifremi-unuttum.html",
+     "hazir": true,
+     "menude": false,
+     "roller": [
+      "super",
+      "gyy",
+      "editor",
+      "kat-ed",
+      "sosyal",
+      "analist"
+     ]
+    },
+    {
+     "id": "yeni-sifre",
+     "baslik": "Yeni Şifre",
+     "ikon": "fa-key",
+     "dosya": "cekirdek/kimlik-yetki/yeni-sifre.html",
+     "hazir": true,
+     "menude": false,
+     "roller": [
+      "super",
+      "gyy",
+      "editor",
+      "kat-ed",
+      "sosyal",
+      "analist"
+     ]
+    },
+    {
+     "id": "davet-kabul",
+     "baslik": "Davet ve E-posta Onayı",
+     "ikon": "fa-envelope-circle-check",
+     "dosya": "cekirdek/kimlik-yetki/davet-kabul.html",
+     "hazir": true,
+     "menude": false,
+     "roller": [
+      "super",
+      "gyy",
+      "editor",
+      "kat-ed",
+      "sosyal",
+      "analist"
+     ]
+    },
+    {
+     "id": "dogrulama-kurulum",
+     "baslik": "2FA Kurulumu",
+     "ikon": "fa-shield",
+     "dosya": "cekirdek/kimlik-yetki/dogrulama-kurulum.html",
+     "hazir": true,
+     "menude": false,
+     "roller": [
+      "super",
+      "gyy",
+      "editor",
+      "kat-ed",
+      "sosyal",
+      "analist"
+     ]
+    },
+    {
+     "id": "davet-eposta",
+     "baslik": "Davet E-postası Önizlemesi",
+     "ikon": "fa-envelope",
+     "dosya": "cekirdek/kimlik-yetki/davet-eposta.html",
+     "hazir": true,
+     "menude": false,
+     "roller": [
+      "super",
+      "gyy"
+     ]
+    },
+    {
+     "id": "baglanti-gecersiz",
+     "baslik": "Bağlantı Geçersiz",
+     "ikon": "fa-link-slash",
+     "dosya": "cekirdek/kimlik-yetki/baglanti-gecersiz.html",
+     "hazir": true,
+     "menude": false,
+     "roller": [
+      "super",
+      "gyy",
+      "editor",
+      "kat-ed",
+      "sosyal",
+      "analist"
+     ]
+    },
+    {
+     "id": "yetki-yok",
+     "baslik": "Yetki Yok (403)",
+     "ikon": "fa-ban",
+     "dosya": "cekirdek/kimlik-yetki/403.html",
+     "hazir": true,
+     "menude": false,
+     "roller": [
+      "super",
+      "gyy",
+      "editor",
+      "kat-ed",
+      "sosyal",
+      "analist"
+     ]
+    },
+    {
+     "id": "bulunamadi",
+     "baslik": "Sayfa Bulunamadı (404)",
+     "ikon": "fa-circle-question",
+     "dosya": "cekirdek/kimlik-yetki/404.html",
+     "hazir": true,
+     "menude": false,
+     "roller": [
+      "super",
+      "gyy",
+      "editor",
+      "kat-ed",
+      "sosyal",
+      "analist"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "site-ayarlari",
+   "ad": "Site Ayarları",
+   "cekirdek": true,
+   "acik": true,
+   "grup": "sistem",
+   "sira": 3,
+   "klasor": "cekirdek/site-ayarlari/",
+   "roller": [
+    "super",
+    "gyy"
+   ],
+   "bagimli": [],
+   "ayarlar": {
+    "zorunlu": {
+     "site": {
+      "taslak": [],
+      "yayin": [
+       "site-adi",
+       "eposta"
+      ]
+     }
+    }
+   },
+   "sayfalar": [
+    {
+     "id": "ayarlar",
+     "baslik": "Site Ayarları",
+     "ikon": "fa-sliders",
+     "dosya": "cekirdek/site-ayarlari/index.html",
+     "hazir": true,
+     "menude": true
+    }
+   ],
+   "bilesenler": []
+  },
+  {
+   "id": "entegrasyonlar",
+   "ad": "Entegrasyonlar",
+   "cekirdek": true,
+   "acik": true,
+   "grup": "sistem",
+   "sira": 4,
+   "klasor": "cekirdek/entegrasyonlar/",
+   "roller": [
+    "super"
+   ],
+   "bagimli": [],
+   "ayarlar": {
+    "zorunlu": {
+     "anahtar": {
+      "taslak": [],
+      "yayin": [
+       "ad",
+       "kapsam"
+      ],
+      "sistem": [
+       "gecerlilik",
+       "deger"
+      ]
+     },
+     "ayar": {
+      "taslak": [],
+      "yayin": [
+       "ad",
+       "adres"
+      ],
+      "sistem": [
+       "api-anahtari",
+       "imza-sirri",
+       "siklik",
+       "zaman-asimi",
+       "deneme",
+       "onbellek"
+      ]
+     }
+    }
+   },
+   "bilesenler": [
+    "entegrasyon-karti",
+    "kart-suzgeci",
+    "maskeli-alan",
+    "durum-rozeti",
+    "uyari-bandi",
+    "log-goruntuleyici",
+    "veri-tablosu",
+    "satir-eylemleri",
+    "silinemez",
+    "cekmece",
+    "onay",
+    "onay-zinciri",
+    "eposta-kodu",
+    "kisa-bildirim",
+    "sekmeli-duzenleme",
+    "aranabilir-liste",
+    "cip-girisi",
+    "birimli-sayi",
+    "ozellik-anahtari",
+    "ilerleme",
+    "grafik",
+    "bos-durum",
+    "zorunlu-alan"
+   ],
+   "sayfalar": [
+    {
+     "id": "liste",
+     "baslik": "Entegrasyonlar",
+     "ikon": "fa-plug",
+     "dosya": "cekirdek/entegrasyonlar/index.html",
+     "hazir": true,
+     "menude": true
+    },
+    {
+     "id": "ayar",
+     "baslik": "Entegrasyon Ayarı",
+     "ikon": "fa-gear",
+     "dosya": "cekirdek/entegrasyonlar/ayar.html",
+     "hazir": true,
+     "menude": false
+    },
+    {
+     "id": "api",
+     "baslik": "API Anahtarları",
+     "ikon": "fa-key",
+     "dosya": "cekirdek/entegrasyonlar/api.html",
+     "hazir": true,
+     "menude": false
+    }
+   ]
+  },
+  {
+   "id": "yasal-metinler",
+   "ad": "Yasal Metinler",
+   "cekirdek": true,
+   "acik": true,
+   "grup": "sistem",
+   "sira": 5,
+   "klasor": "cekirdek/yasal-metinler/",
+   "roller": [
+    "super",
+    "gyy"
+   ],
+   "bagimli": [],
+   "ayarlar": {
+    "zorunlu": {
+     "metin": {
+      "taslak": [
+       "ad"
+      ],
+      "yayin": [
+       "ad",
+       "metin"
+      ],
+      "sistem": [
+       "surum",
+       "yururluk",
+       "adres",
+       "seo-baslik",
+       "seo-aciklama"
+      ]
+     }
+    }
+   },
+   "bilesenler": [
+    "veri-tablosu",
+    "satir-eylemleri",
+    "toplu-islem",
+    "cop-sekmesi",
+    "aranabilir-liste",
+    "bos-durum",
+    "durum-rozeti",
+    "uyari-bandi",
+    "sekmeli-duzenleme",
+    "dil-secici",
+    "zengin-metin",
+    "tarih-saat",
+    "ai-uret",
+    "seo-sekmesi",
+    "cip-girisi",
+    "fark-gorunumu",
+    "birimli-sayi",
+    "onay",
+    "onay-zinciri",
+    "eposta-kodu",
+    "kisa-bildirim",
+    "silinemez",
+    "zorunlu-alan"
+   ],
+   "sayfalar": [
+    {
+     "id": "liste",
+     "baslik": "Yasal Metinler",
+     "ikon": "fa-file-contract",
+     "dosya": "cekirdek/yasal-metinler/index.html",
+     "hazir": true,
+     "menude": true
+    },
+    {
+     "id": "duzenle",
+     "baslik": "Yasal Metin Düzenle",
+     "ikon": "fa-file-pen",
+     "dosya": "cekirdek/yasal-metinler/duzenle.html",
+     "hazir": true,
+     "menude": false
+    },
+    {
+     "id": "surumler",
+     "baslik": "Sürüm Geçmişi",
+     "ikon": "fa-clock-rotate-left",
+     "dosya": "cekirdek/yasal-metinler/surumler.html",
+     "hazir": true,
+     "menude": false
+    },
+    {
+     "id": "onaylar",
+     "baslik": "Onay Kayıtları",
+     "ikon": "fa-list-check",
+     "dosya": "cekirdek/yasal-metinler/onaylar.html",
+     "hazir": true,
+     "menude": false
+    }
+   ]
+  },
+  {
+   "id": "sayfalar",
+   "ad": "Sayfalar",
+   "cekirdek": true,
+   "acik": true,
+   "grup": "sistem",
+   "sira": 6,
+   "klasor": "cekirdek/sayfalar/",
+   "roller": [
+    "super",
+    "gyy"
+   ],
+   "bagimli": [],
+   "ayarlar": {
+    "zorunlu": {
+     "sayfa": {
+      "taslak": [
+       "baslik"
+      ],
+      "yayin": [
+       "baslik",
+       "metin"
+      ],
+      "sistem": [
+       "adres",
+       "seo-baslik",
+       "seo-aciklama"
+      ]
+     }
+    }
+   },
+   "bilesenler": [
+    "veri-tablosu",
+    "satir-eylemleri",
+    "toplu-islem",
+    "cop-sekmesi",
+    "aranabilir-liste",
+    "bos-durum",
+    "durum-rozeti",
+    "uyari-bandi",
+    "sekmeli-duzenleme",
+    "dil-secici",
+    "zengin-metin",
+    "ai-uret",
+    "seo-sekmesi",
+    "cip-girisi",
+    "birimli-sayi",
+    "satir-listesi",
+    "kayda-gore-blok",
+    "onay",
+    "onay-zinciri",
+    "eposta-kodu",
+    "kisa-bildirim",
+    "zorunlu-alan"
+   ],
+   "sayfalar": [
+    {
+     "id": "liste",
+     "baslik": "Sayfalar",
+     "ikon": "fa-file-lines",
+     "dosya": "cekirdek/sayfalar/index.html",
+     "hazir": true,
+     "menude": true
+    },
+    {
+     "id": "duzenle",
+     "baslik": "Sayfa Düzenle",
+     "ikon": "fa-file-pen",
+     "dosya": "cekirdek/sayfalar/duzenle.html",
+     "hazir": true,
+     "menude": false
+    },
+    {
+     "id": "eslesme",
+     "baslik": "Site ve Panel Eşlemesi",
+     "ikon": "fa-diagram-project",
+     "dosya": "cekirdek/sayfalar/eslesme.html",
+     "hazir": true,
+     "menude": false
+    }
+   ]
+  },
+  {
+   "id": "raporlar",
+   "ad": "Raporlar",
+   "cekirdek": true,
+   "acik": true,
+   "grup": "sistem",
+   "sira": 7,
+   "klasor": "cekirdek/raporlar/",
+   "roller": [
+    "super",
+    "gyy",
+    "editor",
+    "kat-ed",
+    "sosyal",
+    "analist"
+   ],
+   "bagimli": [],
+   "ayarlar": {
+    "zorunlu": {
+     "disa-aktarim": {
+      "taslak": [],
+      "yayin": [
+       "alanlar"
+      ],
+      "sistem": [
+       "rapor",
+       "bicim",
+       "aralik"
+      ]
+     }
+    }
+   },
+   "bilesenler": [
+    "veri-tablosu",
+    "satir-eylemleri",
+    "aranabilir-liste",
+    "tarih-araligi",
+    "durum-rozeti",
+    "bos-durum",
+    "kpi",
+    "kart",
+    "kisa-liste",
+    "onay",
+    "onay-zinciri",
+    "kisa-bildirim",
+    "uyari-bandi",
+    "silinemez",
+    "grafik",
+    "ilerleme",
+    "cop-sekmesi",
+    "cekmece",
+    "zorunlu-alan"
+   ],
+   "sayfalar": [
+    {
+     "id": "liste",
+     "baslik": "Sistem Raporu",
+     "ikon": "fa-chart-pie",
+     "dosya": "cekirdek/raporlar/index.html",
+     "hazir": true,
+     "menude": true
+    },
+    {
+     "id": "site",
+     "baslik": "Site İstatistikleri",
+     "ikon": "fa-chart-line",
+     "dosya": "cekirdek/raporlar/site.html",
+     "hazir": true,
+     "menude": true,
+     "roller": [
+      "super",
+      "gyy",
+      "analist"
+     ]
+    },
+    {
+     "id": "disa-aktarim",
+     "baslik": "Dışa Aktarımlar",
+     "ikon": "fa-file-export",
+     "dosya": "cekirdek/raporlar/disa-aktarim.html",
+     "hazir": true,
+     "menude": false
+    }
+   ]
+  },
+  {
+   "id": "denetim-izi",
+   "ad": "Denetim İzi",
+   "cekirdek": true,
+   "acik": true,
+   "grup": "sistem",
+   "sira": 8,
+   "klasor": "cekirdek/denetim-izi/",
+   "roller": [
+    "super",
+    "gyy",
+    "analist"
+   ],
+   "bagimli": [],
+   "bilesenler": [
+    "veri-tablosu",
+    "satir-eylemleri",
+    "aranabilir-liste",
+    "tarih-araligi",
+    "durum-rozeti",
+    "bos-durum",
+    "kpi",
+    "kart",
+    "kisa-liste",
+    "onay",
+    "onay-zinciri",
+    "kisa-bildirim",
+    "uyari-bandi",
+    "silinemez",
+    "fark-gorunumu",
+    "log-goruntuleyici"
+   ],
+   "sayfalar": [
+    {
+     "id": "liste",
+     "baslik": "Denetim İzi",
+     "ikon": "fa-clipboard-list",
+     "dosya": "cekirdek/denetim-izi/index.html",
+     "hazir": true,
+     "menude": true
+    },
+    {
+     "id": "loglar",
+     "baslik": "Sistem Logları",
+     "ikon": "fa-terminal",
+     "dosya": "cekirdek/denetim-izi/loglar.html",
+     "hazir": true,
+     "menude": false
+    },
+    {
+     "id": "kayit",
+     "baslik": "Denetim Kaydı",
+     "ikon": "fa-file-lines",
+     "dosya": "cekirdek/denetim-izi/kayit.html",
+     "hazir": true,
+     "menude": false
+    },
+    {
+     "id": "log",
+     "baslik": "Log Kaydı",
+     "ikon": "fa-terminal",
+     "dosya": "cekirdek/denetim-izi/log.html",
+     "hazir": true,
+     "menude": false
+    }
+   ]
+  },
+  {
+   "id": "sistem-sagligi",
+   "ad": "Sistem Sağlığı",
+   "cekirdek": true,
+   "acik": true,
+   "grup": "sistem",
+   "sira": 9,
+   "klasor": "cekirdek/sistem-sagligi/",
+   "roller": [
+    "super"
+   ],
+   "bagimli": [],
+   "bilesenler": [
+    "kart",
+    "saglik-kutusu",
+    "uyari-bandi",
+    "veri-tablosu",
+    "satir-eylemleri",
+    "silinemez",
+    "log-goruntuleyici",
+    "grafik",
+    "entegrasyon-karti",
+    "cekmece",
+    "onay",
+    "onay-zinciri",
+    "eposta-kodu",
+    "durum-rozeti",
+    "bos-durum"
+   ],
+   "sayfalar": [
+    {
+     "id": "ana",
+     "baslik": "Sistem Sağlığı",
+     "ikon": "fa-heart-pulse",
+     "dosya": "cekirdek/sistem-sagligi/index.html",
+     "hazir": true,
+     "menude": true
+    },
+    {
+     "id": "onbellek",
+     "baslik": "Önbellek ve Rutin Temizlik",
+     "ikon": "fa-broom",
+     "dosya": "cekirdek/sistem-sagligi/onbellek.html",
+     "hazir": true,
+     "menude": false
+    }
+   ]
+  }
+ ]
+}

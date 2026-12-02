@@ -1,0 +1,106 @@
+{
+ "_aciklama": "Trabzonlular Federasyonu paneline özgü örnek veri. İçerik başlıkları ve adlar sitedeki arayüz paketinden okunur.",
+ "simdi": {
+  "tarih": "2026-12-02",
+  "gun": "Çarşamba",
+  "saat": "16.05"
+ },
+ "personalar": {
+  "super": {
+   "ad": "Selim Karaosmanoğlu",
+   "bas_harf": "SK",
+   "unvan": "Süper Admin",
+   "eposta": "selim.karaosmanoglu@trabzonlularfederasyonu.org"
+  },
+  "gyy": {
+   "ad": "Nur Çakıroğlu",
+   "bas_harf": "NÇ",
+   "unvan": "Genel Sekreter",
+   "eposta": "nur.cakiroglu@trabzonlularfederasyonu.org"
+  },
+  "editor": {
+   "ad": "Ayşe Karadeniz",
+   "bas_harf": "AK",
+   "unvan": "İçerik Editörü",
+   "eposta": "ayse.karadeniz@trabzonlularfederasyonu.org"
+  },
+  "kat-ed": {
+   "ad": "Fatma Uzun",
+   "bas_harf": "FU",
+   "unvan": "Dernek Sorumlusu",
+   "eposta": "fatma.uzun@trabzonlularfederasyonu.org"
+  },
+  "sosyal": {
+   "ad": "Zeynep Şahin",
+   "bas_harf": "ZŞ",
+   "unvan": "Başvuru Sorumlusu",
+   "eposta": "zeynep.sahin@trabzonlularfederasyonu.org"
+  },
+  "analist": {
+   "ad": "Elif Demirci",
+   "bas_harf": "ED",
+   "unvan": "Analist",
+   "eposta": "elif.demirci@trabzonlularfederasyonu.org"
+  }
+ },
+ "rozetler": {
+  "mesaj_yeni": 24,
+  "basvuru_yeni": 44
+ },
+ "bildirimler": [
+  {
+   "hedef": "basvuru.mesajlar",
+   "tur": "warm",
+   "ikon": "fa-envelope",
+   "baslik": "24 yeni mesaj",
+   "metin": "Tanıtım Günleri stant talebi ve 3 üyelik sorusu bekliyor",
+   "saat": "15.58",
+   "okunmadi": true
+  },
+  {
+   "hedef": "basvuru.basvurular",
+   "tur": "info",
+   "ikon": "fa-file-signature",
+   "baslik": "44 yeni başvuru",
+   "metin": "Dernek katılımı, burs ve TF Kart başvuruları",
+   "saat": "15.20",
+   "okunmadi": true
+  },
+  {
+   "hedef": "faaliyet.etkinlikler",
+   "tur": "ok",
+   "ikon": "fa-calendar-check",
+   "baslik": "Etkinlik yarın yayına çıkıyor",
+   "metin": "Akçaabat Horon Ekibi Yıl Sonu Gösterisi · 06.12.2026",
+   "saat": "14.40",
+   "okunmadi": true
+  },
+  {
+   "hedef": "dernekler.liste",
+   "tur": "warm",
+   "ikon": "fa-landmark-flag",
+   "baslik": "Dernek onay bekliyor",
+   "metin": "Rotterdam Karadeniz Trabzon Derneği profili gönderildi",
+   "saat": "12.10",
+   "okunmadi": false
+  },
+  {
+   "hedef": "sistem-sagligi.ana",
+   "tur": "warm",
+   "ikon": "fa-triangle-exclamation",
+   "baslik": "SMS servisi uyarısı",
+   "metin": "Son 1 saatte 2 gönderim yeniden denendi",
+   "saat": "11.05",
+   "okunmadi": false
+  },
+  {
+   "hedef": "denetim-izi.liste",
+   "tur": "info",
+   "ikon": "fa-clipboard-list",
+   "baslik": "Toplu dışa aktarım yapıldı",
+   "metin": "Başvurular · CSV · Genel Sekreterlik",
+   "saat": "Dün",
+   "okunmadi": false
+  }
+ ]
+}
